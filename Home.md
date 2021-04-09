@@ -1,7 +1,7 @@
 Welcome to the acmcsuf.com wiki!
 
-Project RoadMap
-## Schedule 📅
+
+## Project Schedule 📅
 Please push your PRs **the Thurs Night**!!!
 
 | Week Date | Features |
