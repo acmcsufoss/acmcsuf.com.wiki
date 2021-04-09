@@ -11,3 +11,6 @@ Please push your PRs **the Thurs Night**!!!
 | April 27th | Task |
 | May 7th | Task |
 | May 14th | Demo Video |
+
+## Resources
+[Planning Doc](https://docs.google.com/document/d/1dRqgq_jt6SHpjfMlq2qEExRGwgfEtWDuGnawYG0aElo/edit?usp=sharing)
