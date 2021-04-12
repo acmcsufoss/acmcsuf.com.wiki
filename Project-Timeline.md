@@ -3,9 +3,9 @@
 | Fridays    | Agenda              |
 | ---------- | ------------------- |
 | April 9th  | Project discussion  |
-| April 18th | Submit PRs          |
-| April 27th | Submit PRs          |
-| May 7th    | Record project demo |
+| April 18th | Submit PRs, Project Standup Discussion        |
+| April 27th | Submit PRs    Project Standup Discussion         |
+| May 7th    | Record project demo,  Project Standup Discussion   |
 | May 14th   | Submit final PRs    |
 
 ## Resources 📚
