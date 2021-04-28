@@ -11,5 +11,5 @@
 
 ## Resources 📚
 
-- [_Contributing_ document](docs/CONTRIBUTING.md)
-- [_Architecture_ document](docs/ARCHITECTURE.md)
+- [_Contributing_ document](https://github.com/EthanThatOneKid/acmcsuf.com/blob/main/CONTRIBUTING.md)
+- [_Architecture_ document](https://github.com/EthanThatOneKid/acmcsuf.com/blob/main/ARCHITECTURE.md)
