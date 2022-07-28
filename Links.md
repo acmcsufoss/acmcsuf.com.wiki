@@ -50,9 +50,15 @@ CSS-Tricks Flexbox Cheat Sheet: [https://css-tricks.com/snippets/css/a-guide-to-
 
 CSS-Tricks Grid Cheat Sheet: [https://css-tricks.com/snippets/css/complete-guide-grid/](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
+SVG Wave Generator: https://getwaves.io/
+
+SVG Background Generator: https://bgjar.com/
+
 # Interview Prep
 
 Technical interview questions for specific languages/frameworks: https://github.com/DopplerHQ/awesome-interview-questions
+
+Leetcode solutions/explanations: https://neetcode.io/
 
 # Misc
 
