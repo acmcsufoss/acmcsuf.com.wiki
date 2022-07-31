@@ -56,6 +56,8 @@ SVG Background Generator: https://bgjar.com/
 
 # Interview Prep
 
+Tech Interview Handbook: https://www.techinterviewhandbook.org/
+
 Technical interview questions for specific languages/frameworks: https://github.com/DopplerHQ/awesome-interview-questions
 
 Leetcode solutions/explanations: https://neetcode.io/
