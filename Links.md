@@ -54,6 +54,8 @@ SVG Wave Generator: https://getwaves.io/
 
 SVG Background Generator: https://bgjar.com/
 
+Postman: https://www.postman.com/
+
 # Interview Prep
 
 Tech Interview Handbook: https://www.techinterviewhandbook.org/
