@@ -54,6 +54,11 @@ SVG Wave Generator: https://getwaves.io/
 
 SVG Background Generator: https://bgjar.com/
 
+Clamp calculator: https://min-max-calculator.9elements.com/
+
+CSS animation generator: https://animista.net/
+
+
 Postman: https://www.postman.com/
 
 # Interview Prep
@@ -63,6 +68,7 @@ Tech Interview Handbook: https://www.techinterviewhandbook.org/
 Technical interview questions for specific languages/frameworks: https://github.com/DopplerHQ/awesome-interview-questions
 
 Leetcode solutions/explanations: https://neetcode.io/
+
 
 # Misc
 
